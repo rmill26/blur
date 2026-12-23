@@ -28,7 +28,8 @@ You need Windows 10 or 11 (64-bit). No administrator rights are needed.
 
 - **Write anywhere:** Click a free spot and start writing. Text can be bold, underlined, colored, superscript or subscript.
 - **Draw:** Use the pen to draw on the sheet with your mouse. The eraser removes whole strokes, or with **Area** only what is under it.
-- **Sizes:** Click the text, pen or eraser tool and set its size with the slider below it.
+- **Sizes:** Click the text, pen or eraser tool and set its size with the slider below it. The mouse pointer shows how thick the pen is and what the area eraser covers.
+- **Search:** `Ctrl` + `F` finds words in your text and in PDFs.
 - **Folders:** Notes live in folders and subfolders, each with its own color. The list on the left can be hidden.
 - **Links:** Put a button in a note that jumps to a certain place in any other note, and back again.
 - **Right-click:** Everything on the sheet, in an opened file and in the folder list has a menu with what you can do there.
@@ -55,6 +56,18 @@ You can work in the opened file too:
 Your notes are saved with the bubble and are there again the next time you open it. The attached file itself does not change.
 
 ![A PDF opened beside the note](docs/file-beside-note.png)
+
+### Search
+
+Press `Ctrl` + `F` or click **Search** to find a word in the open note. Blur looks in:
+
+- your text and the names of bubbles,
+- PDF pages on the sheet,
+- attached PDFs and text files, and the notes you wrote in them.
+
+`Enter` goes to the next match and opens the attached file if needed. In a file with its own window, the search covers only that file.
+
+Scanned pages and images contain no text to search. PDF pages you put on the sheet before version 0.14 have no searchable text either. Insert the PDF again if you want to search it.
 
 ### Links between notes
 
@@ -96,6 +109,7 @@ These are the defaults. Change them in Blur at the top right under **Keys**.
 | `Alt` + `S` / `Alt` + `R` | Pen / eraser |
 | `Alt` + `V` | View and move |
 | `Alt` + `←` | Back after a link |
+| `Ctrl` + `F` | Search |
 | `Ctrl` + mouse wheel | Zoom |
 
 ## Push and pull
