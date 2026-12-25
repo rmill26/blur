@@ -2,9 +2,13 @@
   <img src="docs/banner.svg" alt="Blur" width="100%">
 </p>
 
-A simple, dark note-taking app for studying on Windows. Each note is one large sheet where you can write, draw and add PDFs and images anywhere. Your notes stay on your PC unless you push them to your own private GitHub repo.
+Blur is a simple, dark note-taking app for studying on Windows. Every note is one large sheet: click anywhere to write, draw with the pen, and put your PDFs and images right next to your notes.
 
-![A note in Blur with formulas, a drawing and attached PDFs](docs/sheet.png)
+Your notes are sorted into folders and saved as files on your PC. If you want them on a second device, you can push them to your own private GitHub repo and pull them there. Only this needs a GitHub account.
+
+![A note in Blur with formulas, drawings, a code block and attached PDFs](docs/sheet.png)
+
+![The homepage of Blur with the pinboard, quick notes and folders](docs/home.png)
 
 ## Install
 
@@ -15,4 +19,4 @@ Blur tells you when there is a new version and installs it when you click **Upda
 
 ## Something not working?
 
-Open an [issue](https://github.com/rmill26/blur/issues) and describe what you did and what happened. Issues are public, so do not post private notes there.
+Open an [issue](https://github.com/rmill26/blur/issues) and describe what you did and what happened. Please add your Blur version, which you find at the top of the homepage. Issues are public, so do not post private notes there.
