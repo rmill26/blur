@@ -14,9 +14,10 @@ Your notes are sorted into folders and saved as files on your PC. If you want th
 
 1. Download **[Blur-Setup.exe](https://github.com/rmill26/blur/releases/latest/download/Blur-Setup.exe)** and open it. You need Windows 10 or 11 (64-bit).
 2. If Windows shows “Windows protected your PC”, click **More info** and then **Run anyway**. The warning appears because Blur is a hobby project without a paid signing certificate.
+3. Choose where to install Blur. It always gets a folder of its own, so `D:\` becomes `D:\Blur`.
 
 Blur tells you when there is a new version and installs it when you click **Update**.
 
 ## Something not working?
 
-Open an [issue](https://github.com/rmill26/blur/issues) and describe what you did and what happened. Please add your Blur version, which you find at the top of the homepage. Issues are public, so do not post private notes there.
+Open an [issue](https://github.com/rmill26/blur/issues) and describe what you did and what happened. Please add your Blur version, which you find in the settings under **About Blur**. Issues are public, so do not post private notes there.
